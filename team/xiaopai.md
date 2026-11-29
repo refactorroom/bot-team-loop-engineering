@@ -1,8 +1,8 @@
-# xiaopai | Technical Lead
+# xiaobai | Technical Lead
 
 - OpenBot profile: `lead-xiaobai`
 - Loop: L1
-- Avatar: [Barn owl](../avatars/xiaopai.jpg)
+- Avatar: [Little White wolf mascot](../avatars/xiaopai.jpg)
 
 ## Task instructions
 

@@ -13,7 +13,7 @@ In OpenBot, find **LEAD Principle** in the sidebar and open the chat for the bot
 | Avatar | Start with | Use it for | Ask for |
 | --- | --- | --- | --- |
 | <img src="avatars/denzo.jpg" alt="Denzo avatar" width="64" /> | [`lead-denzo`](team/denzo.md) | A user problem you are still exploring | A problem brief, evidence gaps, and a small experiment |
-| <img src="avatars/xiaopai.jpg" alt="Xiaopai avatar" width="64" /> | [`lead-xiaobai`](team/xiaopai.md) | An approved goal that needs a technical plan | Scope, risks, acceptance checks, and the next owner |
+| <img src="avatars/xiaopai.jpg" alt="Little White wolf avatar" width="64" /> | [`lead-xiaobai`](team/xiaopai.md) | An approved goal that needs a technical plan | Scope, risks, acceptance checks, and the next owner |
 | <img src="avatars/koala.jpg" alt="Koala avatar" width="64" /> | [`lead-koala`](team/koala.md) | A user flow or interface | Design notes and observable usability and accessibility checks |
 | <img src="avatars/taro.png" alt="Taro avatar" width="64" /> | [`lead-taro`](team/taro.md) | An approved change ready to implement | A change in the authorized environment, its revision, and test evidence |
 | <img src="avatars/sentry.jpg" alt="Sentry avatar" width="64" /> | [`lead-sentry`](team/sentry.md) | An independent review of a specified revision | PASS, FAIL, or INCONCLUSIVE with evidence and gaps |
