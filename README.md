@@ -13,7 +13,7 @@ In OpenBot, find **LEAD Principle** in the sidebar and open the chat for the bot
 | Avatar | Start with | Use it for | Ask for |
 | --- | --- | --- | --- |
 | <img src="avatars/denzo.jpg" alt="Denzo avatar" width="64" /> | [`lead-denzo`](team/denzo.md) | A user problem you are still exploring | A problem brief, evidence gaps, and a small experiment |
-| <img src="avatars/xiaopai.jpg" alt="Xiaopai avatar" width="64" /> | [`lead-xiaopai`](team/xiaopai.md) | An approved goal that needs a technical plan | Scope, risks, acceptance checks, and the next owner |
+| <img src="avatars/xiaopai.jpg" alt="Xiaopai avatar" width="64" /> | [`lead-xiaobai`](team/xiaopai.md) | An approved goal that needs a technical plan | Scope, risks, acceptance checks, and the next owner |
 | <img src="avatars/koala.jpg" alt="Koala avatar" width="64" /> | [`lead-koala`](team/koala.md) | A user flow or interface | Design notes and observable usability and accessibility checks |
 | <img src="avatars/taro.png" alt="Taro avatar" width="64" /> | [`lead-taro`](team/taro.md) | An approved change ready to implement | A change in the authorized environment, its revision, and test evidence |
 | <img src="avatars/sentry.jpg" alt="Sentry avatar" width="64" /> | [`lead-sentry`](team/sentry.md) | An independent review of a specified revision | PASS, FAIL, or INCONCLUSIVE with evidence and gaps |
@@ -25,7 +25,7 @@ In OpenBot, find **LEAD Principle** in the sidebar and open the chat for the bot
 
 Copy the [handoff template](team/handoff.md) into your issue or project record. Give the bot the goal, approved input and its version, expected output, allowed actions, stop conditions, and the human who owns the decision. Use an authorized attachment or paste the necessary excerpt if the bot cannot reach a link or file. Keep credentials out of chat.
 
-**First pilot.** Pick one requirement your team already reviews regularly. Record your usual review time and the kinds of gaps reviewers find. Open `lead-xiaopai` and adapt this example before sending it:
+**First pilot.** Pick one requirement your team already reviews regularly. Record your usual review time and the kinds of gaps reviewers find. Open `lead-xiaobai` and adapt this example before sending it:
 
 ```text
 Task: LEAD-001, L1 acceptance criteria review.
@@ -40,7 +40,7 @@ Expect a review tied to the input revision, or a clear request for missing evide
 
 ### 3. Hand off the same revision for independent review
 
-Open `lead-sentry` and send the same approved requirement and revision. Ask for an independent assessment against the agreed criteria. Keep `lead-xiaopai`'s conclusions out of the initial request so the reviewer can form its own view. Ask for a verdict, the evidence used, and what remains unchecked.
+Open `lead-sentry` and send the same approved requirement and revision. Ask for an independent assessment against the agreed criteria. Keep `lead-xiaobai`'s conclusions out of the initial request so the reviewer can form its own view. Ask for a verdict, the evidence used, and what remains unchecked.
 
 Copy both results into the handoff record. If you later assign implementation to `lead-taro`, give it the approved scope and the authorized workspace or sandbox. Send the exact output revision back to `lead-sentry` for verification. Use `lead-rikuo` when release readiness or recovery criteria need a review.
 

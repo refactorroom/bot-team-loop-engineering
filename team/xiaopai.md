@@ -1,6 +1,6 @@
 # xiaopai | Technical Lead
 
-- OpenBot profile: `lead-xiaopai`
+- OpenBot profile: `lead-xiaobai`
 - Loop: L1
 - Avatar: [Barn owl](../avatars/xiaopai.jpg)
 
