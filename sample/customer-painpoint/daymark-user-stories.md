@@ -1,6 +1,6 @@
-# Daymark Customer Pain Point · Proposed User Stories
+# Daymark Customer Pain Point - Proposed User Stories
 
-**Status:** Draft for validation · **Revision:** 0.1 · **Date:** 2026-11-29
+**Status:** Draft for validation - **Revision:** 0.1 - **Date:** 2026-11-29
 
 ## Evidence status
 
@@ -10,7 +10,7 @@
 
 ## Proposed user stories
 
-### US-1 · Choose a starting priority
+### US-1 - Choose a starting priority
 
 As a person planning my day, I want to set priorities for my tasks and see today's highest-priority open work first, so I can choose what to focus on.
 
@@ -21,7 +21,7 @@ As a person planning my day, I want to set priorities for my tasks and see today
 - Today's open tasks are ordered by my assigned priority, with a clear and stable tie order.
 - Any suggested starting task explains that it is based on the priority I chose; the app does not imply it knows my goals.
 
-### US-2 · Keep tasks manageable
+### US-2 - Keep tasks manageable
 
 As a person with tasks to manage, I want to capture a task and choose when I plan to do it, so I can keep today's work separate from everything else.
 
@@ -31,7 +31,7 @@ As a person with tasks to manage, I want to capture a task and choose when I pla
 - I can distinguish tasks planned for today from other open tasks.
 - Invalid task details are explained, and my entered title remains available if saving fails.
 
-### US-3 · Track completion
+### US-3 - Track completion
 
 As a person working through my plan, I want to mark a task done and reopen it if needed, so the list reflects my actual progress.
 
@@ -41,7 +41,7 @@ As a person working through my plan, I want to mark a task done and reopen it if
 - Only the selected task changes state.
 - Completed tasks remain available for review.
 
-### US-4 · Understand progress
+### US-4 - Understand progress
 
 As a person reviewing my day, I want to see what I completed and how much planned work remains, so I can understand my progress.
 
@@ -51,7 +51,7 @@ As a person reviewing my day, I want to see what I completed and how much planne
 - The progress calculation and treatment of tasks added or completed around midnight are defined and consistent.
 - An empty plan has a clear state and does not show a misleading progress value.
 
-### US-5 · Use the demo in a browser (proposed extension)
+### US-5 - Use the demo in a browser (proposed extension)
 
 As a person trying the demo, I want my task changes to remain after a page reload in the same browser, so I can continue the demo without setting tasks up again.
 

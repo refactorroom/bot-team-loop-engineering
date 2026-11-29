@@ -28,7 +28,7 @@ Copy the [handoff template](team/handoff.md) into your issue or project record. 
 **First pilot.** Pick one requirement your team already reviews regularly. Record your usual review time and the kinds of gaps reviewers find. Open `lead-xiaobai` and adapt this example before sending it:
 
 ```text
-Task: LEAD-001, L1 acceptance criteria review.
+Task: LEAD-001, L2 acceptance criteria review.
 Input: [paste the approved requirement or provide an authorized link and exact revision].
 Goal: Identify gaps that would prevent an independent reviewer from checking this requirement.
 Allowed actions: Review only. Use the supplied input and stop if it is missing or stale.
@@ -58,24 +58,24 @@ The loops describe different decisions and scopes. They are areas of responsibil
 
 | Loop | Decision | Typical evidence |
 | --- | --- | --- |
-| L0 · Agile product feedback | Is the team solving a real user problem? | Customer observations, a hypothesis, an experiment, and user outcomes |
-| L1 · Software development life cycle (SDLC) | Is the software ready to release and operate? | Approved requirements, design decisions, a code revision, independent checks, and recovery criteria |
-| L2 · Agent development life cycle (ADLC) | Should an agent version be promoted, revised, or rolled back? | Versioned contracts, baseline and candidate evaluations, run failures, and review |
-| L3 · Agent execution | Can this task finish within its authority, evidence, and budget? | Task contract, actions and results, resource use, and stop reason |
+| L1 - Agile product feedback | Is the team solving a real user problem? | Customer observations, a hypothesis, an experiment, and user outcomes |
+| L2 - Software development life cycle (SDLC) | Is the software ready to release and operate? | Approved requirements, design decisions, a code revision, independent checks, and recovery criteria |
+| L3 - Agent development life cycle (ADLC) | Should an agent version be promoted, revised, or rolled back? | Versioned contracts, baseline and candidate evaluations, run failures, and review |
+| L4 - Agent execution | Can this task finish within its authority, evidence, and budget? | Task contract, actions and results, resource use, and stop reason |
 
-An approved agent version can handle many L3 tasks while a separate candidate is evaluated at L2. Software work can also continue while agent work proceeds, provided the version in use still meets its release criteria.
+An approved agent version can handle many L4 tasks while a separate candidate is evaluated at L3. Software work can also continue while agent work proceeds, provided the version in use still meets its release criteria.
 
 ## Repository contents
 
 | Path | Purpose |
 | --- | --- |
-| [`team/denzo.md`](team/denzo.md) | L0 product discovery and experiment design |
-| [`team/xiaopai.md`](team/xiaopai.md) | L1 technical planning, architecture, and release recommendation |
-| [`team/koala.md`](team/koala.md) | L1 product and interaction design |
-| [`team/taro.md`](team/taro.md) | L1 software implementation |
-| [`team/sentry.md`](team/sentry.md) | Independent L1 and L2 assurance |
-| [`team/rikuo.md`](team/rikuo.md) | L1 operational readiness and recovery |
-| [`team/panda.md`](team/panda.md) | L2 agent contracts, evaluations, and improvement |
+| [`team/denzo.md`](team/denzo.md) | L1 product discovery and experiment design |
+| [`team/xiaopai.md`](team/xiaopai.md) | L2 technical planning, architecture, and release recommendation |
+| [`team/koala.md`](team/koala.md) | L2 product and interaction design |
+| [`team/taro.md`](team/taro.md) | L2 software implementation |
+| [`team/sentry.md`](team/sentry.md) | Independent L2 and L3 assurance |
+| [`team/rikuo.md`](team/rikuo.md) | L2 operational readiness and recovery |
+| [`team/panda.md`](team/panda.md) | L3 agent contracts, evaluations, and improvement |
 | [`team/foundry.md`](team/foundry.md) | Bot design and setup support after approval |
 | [`team/handoff.md`](team/handoff.md) | Copyable task and evidence record |
 | [`avatars/`](avatars/) | Team avatar images referenced by role documents |
@@ -99,7 +99,7 @@ These steps are guidance for applying the playbook. This repository contains no 
 2. **Keep behavior and evidence connected.** Link the problem, approved requirement, design decision, change, verification, release, and observed outcome to exact revisions. Revisit affected decisions when inputs change.
 3. **Keep verification independent.** The implementation owner supplies a change and evidence. An independent reviewer checks the approved criteria against that revision and reports PASS, FAIL, or INCONCLUSIVE. A human owner makes the release decision. Hold when a mandatory gate fails or lacks evidence.
 4. **Enforce authority where actions happen.** Start with read and draft access. Grant scoped writes only when needed, and enforce limits in the tools or services that perform actions. Approval must identify the action, target, and environment. Set a task-wide deadline and budget, including retries and handoffs. Check authoritative state before repeating an uncertain write.
-5. **Improve agent versions using evidence.** Route product gaps to L0, software defects to L1, recurring agent behavior to L2, and run-specific recovery to L3. Compare agent changes on matched normal, ambiguous, denied, and failure cases. A prohibited action blocks promotion.
+5. **Improve agent versions using evidence.** Route product gaps to L1, software defects to L2, recurring agent behavior to L3, and run-specific recovery to L4. Compare agent changes on matched normal, ambiguous, denied, and failure cases. A prohibited action blocks promotion.
 6. **Measure the whole workflow.** Track customer task success, delivery lead time, escaped defects, recovery time, accepted agent outcomes, cost per accepted outcome, and human review effort against a baseline. Keep a manual fallback and a way to disable or roll back a release.
 
 ## Source material

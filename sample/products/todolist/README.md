@@ -1,4 +1,4 @@
-# Daymark · LEAD todo list sample
+# Daymark - LEAD todo list sample
 
 A small full-stack Next.js demo for planning daily tasks, setting priorities, marking work complete, and reviewing progress. It uses a local SQLite database and runs on loopback only. It is a single-user learning sample; it has no login or multi-user isolation.
 

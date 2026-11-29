@@ -1,6 +1,6 @@
 # Daymark Software Requirements Specification
 
-**Status:** Draft proposal · **Revision:** 0.1 · **Date:** 2026-11-29 · **Related:** [Product Requirements](daymark-product-requirements.md)
+**Status:** Draft proposal - **Revision:** 0.1 - **Date:** 2026-11-29 - **Related:** [Product Requirements](daymark-product-requirements.md)
 
 ## 1. Purpose and system boundary
 

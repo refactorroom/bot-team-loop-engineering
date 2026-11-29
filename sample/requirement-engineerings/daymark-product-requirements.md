@@ -1,6 +1,6 @@
 # Daymark Product Requirements
 
-**Status:** Draft for product-owner review · **Revision:** 0.1 · **Date:** 2026-11-29
+**Status:** Draft for product-owner review - **Revision:** 0.1 - **Date:** 2026-11-29
 
 ## Problem and intended outcome
 

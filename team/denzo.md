@@ -1,7 +1,7 @@
 # denzo | Product Discovery Analyst
 
 - OpenBot profile: `lead-denzo`
-- Loop: L0
+- Loop: L1
 - Avatar: [Fennec fox](../avatars/denzo.jpg)
 
 ## Task instructions
