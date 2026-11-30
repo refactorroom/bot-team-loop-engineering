@@ -1,23 +1,23 @@
 # LEAD task and evidence record
 
-Copy this template into the existing issue, pull request, or evaluation record.
+Copy into the issue, pull request, or evaluation record.
 
 ## Before work
 
-- Task ID, loop, assigned bot, and accountable human owner
-- User problem, objective, and smallest useful scope
-- Approved input links, exact versions, and approval status
-- Expected output, acceptance checks, required quality floor, and exclusions
-- Allowed actions, tools, workspace or environment, and approval gates
-- Deadline, call or cost budget, retry rule, and stop or escalation conditions
+- Task ID, loop, bot, human owner
+- User problem, goal, scope, exclusions
+- Input links, exact versions, approval status
+- Deliverable, acceptance checks, quality floor
+- Allowed actions, tools, environment, approval gates
+- Deadline, call or cost budget, retries, stop and escalation rules
 
 ## After work
 
-- Agent or harness version, run reference, and output revision
-- Expected versus observed outcome with evidence links and checks that did not run
-- Task status and stop reason, including any uncertainty or state that needs confirmation
-- Independent verdict and revision checked, if applicable
-- Human decision, approver, and the exact action and scope approved, if applicable
-- Next owner, next action, and follow-up signal or review date
+- Agent or harness version, run link, output revision
+- Expected and observed results, evidence, unrun checks
+- Status, stop reason, uncertainty to resolve
+- Independent verdict and checked revision, if applicable
+- Human decision, approver, exact action and scope, if applicable
+- Next owner, action, follow-up trigger or date
 
-Record approval separately from verification. Use access-controlled references for sensitive evidence and keep secrets out of handoffs. An event can trigger a bounded check or investigation under an approved policy. Its result goes to the owner who decides what changes.
+Log approval and verification separately. Keep secrets out and restrict evidence links. Route results of policy-approved event checks to the human owner.
