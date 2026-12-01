@@ -16,6 +16,7 @@ In OpenBot, find **LEAD Principle** in the sidebar and open the chat for the bot
 | <img src="avatars/xiaopai.jpg" alt="Little White wolf avatar" width="64" /> | [`lead-xiaobai`](team/xiaopai.md) | An approved goal that needs a technical plan | Scope, risks, acceptance checks, and the next owner |
 | <img src="avatars/koala.jpg" alt="Koala avatar" width="64" /> | [`lead-koala`](team/koala.md) | A user flow or interface | Design notes and observable usability and accessibility checks |
 | <img src="avatars/taro.png" alt="Taro avatar" width="64" /> | [`lead-taro`](team/taro.md) | An approved change ready to implement | A change in the authorized environment, its revision, and test evidence |
+| <img src="avatars/review.jpg" alt="Meerkat avatar" width="64" /> | [`lead-review`](team/review.md) | Code review of an authorized diff or pull request | Findings by severity with file, line, impact, and suggested fixes |
 | <img src="avatars/qa.jpg" alt="Red panda avatar" width="64" /> | [`lead-qa`](team/qa.md) | Automated regression, API, or end-to-end checks on an approved build | Test evidence, reproducible failures, and coverage gaps |
 | <img src="avatars/sentry.jpg" alt="Sentry avatar" width="64" /> | [`lead-sentry`](team/sentry.md) | An independent review of a specified revision | PASS, FAIL, or INCONCLUSIVE with evidence and gaps |
 | <img src="avatars/rikuo.jpg" alt="Rikuo avatar" width="64" /> | [`lead-rikuo`](team/rikuo.md) | Release readiness, a reliability issue, or recovery | Impact, health evidence, and recovery or rollback criteria |
@@ -43,7 +44,7 @@ Expect a review tied to the input revision, or a clear request for missing evide
 
 Open `lead-sentry` and send the same approved requirement and revision. Ask for an independent assessment against the agreed criteria. Keep `lead-xiaobai`'s conclusions out of the initial request so the reviewer can form its own view. Ask for a verdict, the evidence used, and what remains unchecked.
 
-Copy both results into the handoff record. If you later assign implementation to `lead-taro`, give it the approved scope and the authorized workspace or sandbox. For automated QA, give `lead-qa` the exact output revision, approved acceptance checks, and the authorized test environment. Give `lead-sentry` the same revision and QA evidence for its independent verdict. Use `lead-rikuo` when release readiness or recovery criteria need a review.
+Copy both results into the handoff record. If you later assign implementation to `lead-taro`, give it the approved scope and the authorized workspace or sandbox. For code review, give `lead-review` the approved brief, diff or pull request, and exact revision. Route fixes to `lead-taro` and have `lead-review` check the revised diff when needed. For automated QA, give `lead-qa` the exact output revision, approved acceptance checks, and the authorized test environment. Give `lead-sentry` the same revision and any code review findings and QA evidence for its independent verdict. Use `lead-rikuo` when release readiness or recovery criteria need a review.
 
 ### 4. Record the decision and route follow-up
 
@@ -74,6 +75,7 @@ An approved agent version can handle many L5 tasks while a separate candidate is
 | [`team/xiaopai.md`](team/xiaopai.md) | L3 technical planning, architecture, and release recommendation |
 | [`team/koala.md`](team/koala.md) | L3 product and interaction design |
 | [`team/taro.md`](team/taro.md) | L3 software implementation |
+| [`team/review.md`](team/review.md) | L3 code review and actionable findings |
 | [`team/qa.md`](team/qa.md) | L3 automated testing and evidence for Sentry |
 | [`team/sentry.md`](team/sentry.md) | Independent L3 and L4 assurance |
 | [`team/rikuo.md`](team/rikuo.md) | L3 operational readiness and recovery |
